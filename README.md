@@ -123,7 +123,7 @@ The latest debug APK is compiled and ready at:
 2. Tap the APK file to install (allow "Install from Unknown Sources" if prompted).
 3. Open **Builder**.
 4. On the Login Screen, tap **Configure Backend Host**:
-   - For Local Wi-Fi testing: Enter your computer's Wi-Fi IP (e.g. `http://192.168.0.113:8000`).
+   - For Local Wi-Fi testing: Enter your computer's Wi-Fi IP (e.g. `http:/`).
    - For Remote 24/7 Cloud: Enter your public HTTPS URL (e.g. `https://builder-api.onrender.com`).
    - Tap **Save & Apply**.
 
