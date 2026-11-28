@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: builder-erp-api
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: builder-postgres
+          property: connectionString
+      - key: PYTHON_VERSION
+        value: 3.10.12
+
+databases:
+  - name: builder-postgres
+    plan: starter
+    databaseName: builder_procure
+    user: builder_admin
